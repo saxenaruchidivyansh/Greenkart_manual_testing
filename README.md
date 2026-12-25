@@ -1,50 +1,149 @@
-# GreenKart – Manual Testing Project
+GreenKart Manual Testing Project
 
-## 1. Project Overview
-GreenKart is an e-commerce website project used to practice manual software testing.
+Project Overview
 
-The objective of this project is to validate homepage elements and basic functionality from an end-user perspective.
+GreenKart is a sample grocery-shopping website used for hands-on manual
+testing practice. This project documents functional and negative testing
+activities performed from a QA tester's perspective.
 
-## 2. Project Type
-- Domain: E-commerce
-- Testing Type: Manual Testing
-- Testing Level: Functional Testing
 
-## 3. Testing Scope
-The following homepage elements were tested:
-- Homepage loading
-- GreenKart logo visibility
-- Search box visibility
-- Vegetable product display
-- Add to Cart button visibility
+Project Objectives
 
-## 4. Test Execution Summary
 
-| Metric | Result |
-|---|---:|
-| Total Test Cases | 5 |
-| Passed | 5 |
-| Failed | 0 |
-| Blocked | 0 |
+Understand the manual testing process.
 
-## 5. Tools Used
-- Microsoft Excel – Test Case Documentation
-- GitHub – Project Documentation
-- Manual Testing – Test Execution
+Identify test scenarios and write test cases.
 
-## 6. Project Deliverables
-- Test Scenarios
-- Test Cases
-- Test Execution Results
-- Bug Reporting Documentation
+Execute test cases and record actual results.
 
-## 7. Learning Outcomes
-- Understanding manual testing concepts
-- Writing and executing test cases
-- Comparing expected and actual results
-- Documenting testing results
+Report observed issues with clear reproduction steps.
 
-## 8. Project Status
-Homepage testing completed.
+Maintain organized QA documentation for a portfolio.
 
-**Author:** QA Tester – Portfolio Project
+
+Scope of Testing
+
+The current practice covers: - Homepage: page loading, logo, search box,
+product display, and Add to Cart button visibility. - Shopping Cart:
+cart behavior, product quantity controls, and checkout behavior. -
+Negative Testing: boundary and unexpected-input/interaction scenarios
+where applicable.
+
+
+Testing Approach
+
+Testing is performed manually using a web browser. Test scenarios, test
+cases, execution results, and bug reports are maintained in Excel.
+
+
+Tools Used
+
+
+Microsoft Excel --- test scenarios, test cases, test execution records, and bug reports.
+
+Web browser --- manual execution and observation.
+
+GitHub --- version control and portfolio documentation.
+
+
+
+Jira has not yet been used for this project. Jira bug reporting is
+planned as a future learning activity.
+
+
+
+Project Documents
+
+The repository is intended to contain these documents:
+
+
+
+  File                                Purpose
+
+
+
+  Test_Scenarios.xlsx               High-level conditions and features
+                                      to test
+
+
+  Homepage_Test_Execution.xlsx      Homepage test execution results
+
+
+  Cart_Test_Execution.xlsx          Shopping cart test execution
+                                      results
+
+
+  Negative_Test_Cases.xlsx          Negative test cases and edge-case
+                                      checks
+
+
+  Bug_Report.xlsx                   Defects observed during testing
+
+File names in the repository may differ slightly from this list; use the
+actual uploaded file names.
+
+
+Execution Summary
+
+Homepage
+
+The following homepage checks were recorded as Pass: - Homepage
+opens successfully. - GreenKart logo is visible. - Search box is
+visible. - Vegetable products are displayed. - Add to Cart buttons are
+visible.
+
+
+Shopping Cart
+
+Cart testing included product quantity and checkout behavior. Refer to
+Cart_Test_Execution.xlsx for the recorded execution results.
+
+
+Bugs Observed
+
+The following observations were documented for review:
+
+
+
+  Bug ID                  Summary                 Module
+
+
+
+  GKT-BUG-001             Checkout button does    Shopping Cart
+                          not respond when the
+                          cart is empty           
+
+
+  GKT-BUG-002             Product is removed      Shopping Cart
+                          immediately when the
+                          minus button is clicked 
+                      at quantity 1           
+
+
+
+Note: These are observed behaviors. Confirm the expected application
+behavior or requirements before treating each observation as a verified
+defect.
+
+
+Bug Reporting Details
+
+Each bug report should include: - Bug ID and concise title - Module and
+test environment - Preconditions and test data - Steps to reproduce -
+Expected result and actual result - Severity, priority, and status
+
+
+Learning Outcomes
+
+Through this project, I am practicing: - Test scenario and test case
+design - Positive and negative testing - Test execution and result
+documentation - Defect identification and reporting - QA documentation
+and GitHub portfolio management
+
+
+Disclaimer
+
+This is a learning and portfolio project. Testing observations are based
+on the behavior encountered during practice and are not claims about a
+production system.
+
